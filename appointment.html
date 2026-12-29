@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArogyaCare Multispeciality Hospital | Book Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div role="region" aria-label="Emergency Contact">
+    <strong>24/7 Emergency &amp; Ambulance Helpline:</strong> +91-1800-555-0199
+  </div>
+
+  <header>
+    <h1>ArogyaCare Multispeciality Hospital</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services &amp; Departments</a></li>
+        <li><a href="doctors.html">Doctors Directory</a></li>
+        <li><a href="appointment.html">Book Appointment</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Book a Hospital Appointment</h2>
+    <p>Fill out the form below to request an outpatient consultation. Our desk will confirm via SMS or phone call.</p>
+
+    <form action="#" method="post">
+      <label for="patient-name">Patient Full Name *</label><br>
+      <input type="text" id="patient-name" name="patient_name" required><br><br>
+
+      <label for="patient-phone">Phone Number *</label><br>
+      <input type="tel" id="patient-phone" name="patient_phone" required><br><br>
+
+      <label for="patient-email">Email Address</label><br>
+      <input type="email" id="patient-email" name="patient_email"><br><br>
+
+      <label for="department">Select Department *</label><br>
+      <select id="department" name="department" required>
+        <option value="">-- Choose Department --</option>
+        <option value="general">General Medicine</option>
+        <option value="cardiology">Cardiology</option>
+        <option value="pediatrics">Pediatrics</option>
+        <option value="diagnostics">Diagnostics &amp; Lab</option>
+      </select><br><br>
+
+      <label for="doctor">Preferred Doctor (Optional)</label><br>
+      <select id="doctor" name="doctor">
+        <option value="any">First Available Specialist</option>
+        <option value="patel">Dr. Vikram Patel (Cardiology)</option>
+        <option value="sharma">Dr. Neha Sharma (Pediatrics)</option>
+        <option value="joshi">Dr. Siddharth Joshi (General Medicine)</option>
+      </select><br><br>
+
+      <label for="appt-date">Preferred Date *</label><br>
+      <input type="date" id="appt-date" name="appt_date" required><br><br>
+
+      <label for="symptoms">Reason for Visit / Symptoms</label><br>
+      <textarea id="symptoms" name="symptoms" rows="4" cols="40"></textarea><br><br>
+
+      <button type="submit">Confirm Appointment Request</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ArogyaCare Multispeciality Hospital. All rights reserved.</p>
+  </footer>
+</body>
+</html>
